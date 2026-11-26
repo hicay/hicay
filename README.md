@@ -32,7 +32,7 @@ Currently contributing to: [NestJS](https://github.com/nestjs) · [axum](https:/
 | Package | |
 |---|---|
 | [react-native-text-avatar](https://github.com/hicay/react-native-text-avatar) | Text avatar component for React Native · ⭐ 28 · ~3.7k npm downloads/year |
-| [videojs-story-view](https://github.com/hicay/videojs-story-view) | Instagram-style stories for the web: a `<story-view>` element and a Video.js 8 plugin · [demo](https://hicay.github.io/videojs-story-view/) |
+| [videojs-story-view](https://github.com/hicay/videojs-story-view) | Instagram-style stories for the web: a `<story-view>` element and a Video.js 8 plugin · [demo](https://hicay.github.io/videojs-story-view/) · [npm](https://www.npmjs.com/package/videojs-story-view) |
 
 ---
 
