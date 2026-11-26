@@ -1,0 +1,40 @@
+### Hi, I'm Salih Çağlar İspirli 👋
+
+Full-stack web developer based in Amsterdam. I build web apps end to end: TypeScript and Node.js (NestJS) on the backend, React and Next.js on the frontend, and serverless on Cloudflare Workers and Vercel, with Rust where speed matters.
+
+- 🛠️ Building [TranscribeTube](https://www.transcribetube.com), AI transcription for YouTube videos, podcasts and audio
+- 💼 [LinkedIn](https://www.linkedin.com/in/salih-caglar-ispirli/) · 🐦 [@caglarispirli](https://x.com/caglarispirli)
+
+---
+
+### 🧰 Stack
+
+**Frontend:** TypeScript · React · Next.js · Astro<br>
+**Mobile:** React Native · Swift<br>
+**Backend:** Node.js · NestJS · Rust · Python<br>
+**Cloud:** Cloudflare Workers / R2 · Vercel · Docker
+
+---
+
+### 🧩 Open source
+
+I like reading the source of the frameworks I use and sending fixes upstream.
+
+| | |
+|---|---|
+| **13** | merged pull requests in the NestJS ecosystem, including the [core framework](https://github.com/nestjs/nest/pull/18748) |
+| **9** | NestJS repositories: nest, config, swagger, mongoose, terminus, bull, axios, passport, docs |
+
+Currently contributing to: [NestJS](https://github.com/nestjs) · [axum](https://github.com/tokio-rs/axum)
+
+**My packages**
+
+| Package | |
+|---|---|
+| [react-native-text-avatar](https://github.com/hicay/react-native-text-avatar) | Text avatar component for React Native · ⭐ 28 · ~3.7k npm downloads/year |
+
+---
+
+### 🔐 On the side: security
+
+In my spare time I hunt for bugs in web frameworks and report them privately to the maintainers. One published advisory so far: [GHSA-fvjq-6m4v-mw3m](https://github.com/nestjs/nest/security/advisories/GHSA-fvjq-6m4v-mw3m) (NestJS, High).
