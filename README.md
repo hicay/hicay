@@ -38,4 +38,9 @@ Currently contributing to: [NestJS](https://github.com/nestjs) · [axum](https:/
 
 ### 🔐 On the side: security
 
-In my spare time I hunt for bugs in web frameworks and report them privately to the maintainers. One published advisory so far: [GHSA-fvjq-6m4v-mw3m](https://github.com/nestjs/nest/security/advisories/GHSA-fvjq-6m4v-mw3m) (NestJS, High).
+In my spare time I hunt for bugs in web frameworks and report them privately to the maintainers. Published advisories so far:
+
+| Advisory | |
+|---|---|
+| [GHSA-fvjq-6m4v-mw3m](https://github.com/nestjs/nest/security/advisories/GHSA-fvjq-6m4v-mw3m) | NestJS — middleware bypass on `platform-fastify` (High) |
+| [GHSA-c8pq-854x-25q2](https://github.com/socketio/socket.io/security/advisories/GHSA-c8pq-854x-25q2) | Engine.IO (Socket.IO) — DoS via memory exhaustion (High) |
