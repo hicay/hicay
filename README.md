@@ -20,9 +20,11 @@ Full-stack web developer based in Amsterdam. I build web apps end to end: TypeSc
 
 I like reading the source of the frameworks I use and sending fixes upstream.
 
+[![NestJS merged PRs](https://img.shields.io/github/issues-search?query=author%3Ahicay%20org%3Anestjs%20is%3Apr%20is%3Amerged&label=NestJS%20merged%20PRs&color=e0234e&logo=nestjs)](https://github.com/search?q=author%3Ahicay+org%3Anestjs+is%3Apr+is%3Amerged&type=pullrequests)
+
 | | |
 |---|---|
-| **14** | merged pull requests in the NestJS ecosystem, including the [core framework](https://github.com/nestjs/nest/pull/18748) |
+| **17** | merged pull requests in the NestJS ecosystem, 4 of them in the [core framework](https://github.com/search?q=author%3Ahicay+repo%3Anestjs%2Fnest+is%3Apr+is%3Amerged&type=pullrequests) |
 | **10** | NestJS repositories: nest, config, swagger, mongoose, sequelize, terminus, bull, axios, passport, docs |
 
 Currently contributing to: [NestJS](https://github.com/nestjs) · [axum](https://github.com/tokio-rs/axum)
