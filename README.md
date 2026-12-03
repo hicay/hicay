@@ -24,8 +24,7 @@ I like reading the source of the frameworks I use and sending fixes upstream.
 
 | | |
 |---|---|
-| **17** | merged pull requests in the NestJS ecosystem, 4 of them in the [core framework](https://github.com/search?q=author%3Ahicay+repo%3Anestjs%2Fnest+is%3Apr+is%3Amerged&type=pullrequests) |
-| **10** | NestJS repositories: nest, config, swagger, mongoose, sequelize, terminus, bull, axios, passport, docs |
+| **11** | NestJS repositories: nest, config, swagger, mongoose, sequelize, terminus, bull, axios, passport, jwt, docs |
 
 Currently contributing to: [NestJS](https://github.com/nestjs) · [axum](https://github.com/tokio-rs/axum)
 
