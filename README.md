@@ -22,9 +22,7 @@ I like reading the source of the frameworks I use and sending fixes upstream.
 
 [![NestJS merged PRs](https://img.shields.io/github/issues-search?query=author%3Ahicay%20org%3Anestjs%20is%3Apr%20is%3Amerged&label=NestJS%20merged%20PRs&color=e0234e&logo=nestjs)](https://github.com/search?q=author%3Ahicay+org%3Anestjs+is%3Apr+is%3Amerged&type=pullrequests)
 
-| | |
-|---|---|
-| **11** | NestJS repositories: nest, config, swagger, mongoose, sequelize, terminus, bull, axios, passport, jwt, docs |
+NestJS repositories: nest, config, swagger, mongoose, sequelize, terminus, bull, axios, passport, jwt, docs
 
 Currently contributing to: [NestJS](https://github.com/nestjs) · [axum](https://github.com/tokio-rs/axum)
 
