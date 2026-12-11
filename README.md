@@ -24,7 +24,7 @@ I like reading the source of the frameworks I use and sending fixes upstream.
 
 NestJS repositories: nest, config, swagger, mongoose, sequelize, terminus, bull, axios, passport, jwt, docs
 
-Currently contributing to: [NestJS](https://github.com/nestjs) · [axum](https://github.com/tokio-rs/axum)
+Currently contributing to: [NestJS](https://github.com/nestjs) · [Node.js](https://github.com/nodejs/node) · [undici](https://github.com/nodejs/undici) · [axum](https://github.com/tokio-rs/axum)
 
 **My packages**
 
@@ -41,5 +41,6 @@ In my spare time I hunt for bugs in web frameworks and report them privately to 
 
 | Advisory | |
 |---|---|
+| [GHSA-5jx6-q7gq-p2vm](https://github.com/fastify/fastify/security/advisories/GHSA-5jx6-q7gq-p2vm) | Fastify — DoS via memory amplification from tiny request body chunks (High, CVE-2026-135218) |
 | [GHSA-fvjq-6m4v-mw3m](https://github.com/nestjs/nest/security/advisories/GHSA-fvjq-6m4v-mw3m) | NestJS — middleware bypass on `platform-fastify` (High) |
 | [GHSA-c8pq-854x-25q2](https://github.com/socketio/socket.io/security/advisories/GHSA-c8pq-854x-25q2) | Engine.IO (Socket.IO) — DoS via memory exhaustion (High) |
